@@ -54,12 +54,13 @@ header h1 {
 
 nav {
   display: flex;
+  gap: 10px;
+  align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  margin-bottom: 10px;
+  flex-wrap: wrap; /* Garante que os botões saltam para a linha seguinte de forma limpa se não couberem */
   width: 100%;
-  padding: 0 10px;
+  max-width: 500px; /* Limita a largura do menu para os botões ficarem bem centrados */
+  margin: 0 auto;
 }
 
 nav a {
@@ -68,10 +69,11 @@ nav a {
   font-weight: bold;
   font-family: sans-serif;
   background-color: #7b1385;
-  padding: 8px 14px;
+  padding: 8px 12px;
   border-radius: 50px;
   border: 2px solid black;
-}
+  font-size: 14px;
+} 
 
 nav a:hover {
   opacity: 0.9;
