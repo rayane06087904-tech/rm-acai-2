@@ -1,0 +1,125 @@
+/* Configuração Geral */
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f0f8;
+color: #333;
+margin: 0;
+padding: 0;
+/* Removi o display: flex daqui para as coisas não ficarem lado a lado! */
+}
+
+/* Estilo do Cabeçalho para centrar o menu no topo */
+header {
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+padding: 20px;
+width: 100%;
+}
+
+nav {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+}
+
+nav a {
+color: #ffffff;
+text-decoration: none;
+font-weight: bold;
+font-family: sans-serif;
+background-color: #7b1385;
+padding: 8px 14px;
+border-radius: 50px;
+border: 2px solid black;
+}
+
+nav a:hover {
+opacity: 0.9;
+}
+
+.container {
+background-color: #ffffff;
+margin: 10px auto 40px auto; /* O 'auto' nas laterais mantém o quadrado branco centrado abaixo do menu */
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+max-width: 450px;
+width: 100%;
+}
+
+h1 {
+color: #4a154b;
+margin-bottom: 10px;
+}
+
+h2 {
+text-align: center;
+}
+
+h3 {
+color: #6b2d5c;
+border-bottom: 2px solid #f0e6f2;
+padding-bottom: 5px;
+margin-top: 20px;
+text-align: left;
+}
+
+.opcao {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 8px 0;
+}
+
+/* Botões */
+.botao {
+background-color: #6b2d5c;
+color: white;
+border: none;
+padding: 12px 20px;
+font-size: 16px;
+border-radius: 6px;
+cursor: pointer;
+width: 100%;
+margin-top: 20px;
+}
+
+a {
+text-decoration: none; /* Tira qualquer sublinhado dos links */
+}
+
+.btn-finalizar {
+background-color: #4A154B;
+color: white;
+border: none;
+padding: 10px 20px;
+font-size: 15px;
+border-radius: 6px;
+cursor: pointer;
+margin-top: 15px;
+text-decoration: none;
+display: block;       /* Transforma o botão num bloco */
+margin-left: auto;    /* Centra automaticamente à esquerda */
+margin-right: auto;   /* Centra automaticamente à direita */
+}
+
+.btn-finalizar:hover {
+background-color: #6a1b9a;
+}
+
+.botao:hover {
+background-color: #4a154b;
+}
+
+.fundo{
+position: fixed;
+top: 0;
+left: 0;
+width: 100vw;
+height: 100vh;
+object-fit: fill;
+z-index: -1;
+}

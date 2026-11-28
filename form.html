@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Tela de Cadastro - R&M Açaí</title>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f0f8;
+color: #333;
+margin: 0;
+padding: 0;
+}
+
+/* Cabeçalho unificado com o menu no topo */
+header {
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+padding: 20px;
+}
+
+.logo {
+width: 100px;
+height: 90px;
+border-radius: 50%;
+object-fit: cover;
+margin-bottom: 5px;
+background-color: #47034b;
+padding: 4px;
+}
+
+header h1 {
+font-size: 22px;
+margin-bottom: 15px;
+color: black;
+}
+
+nav {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+margin-bottom: 10px;
+}
+
+nav a {
+color: #ffffff;
+text-decoration: none;
+font-weight: bold;
+font-family: sans-serif;
+background-color: #7b1385;
+padding: 8px 14px;
+border-radius: 50px;
+border: 2px solid black;
+}
+
+nav a:hover {
+opacity: 0.9;
+}
+
+/* Caixa branca do formulário */
+.container {
+background-color: #ffffff;
+margin: 20px auto 40px auto;
+box-sizing: border-box;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+max-width: 450px;
+width: 100%;
+}
+
+label {
+display: block;
+margin-top: 10px;
+font-weight: bold;
+color: #4a154b;
+}
+
+input {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+border: 1px solid #434343;
+border-radius: 5px;
+box-sizing: border-box;
+}
+
+.botoes {
+margin-top: 15px;
+text-align: center;
+}
+
+button {
+padding: 10px 20px;
+margin: 5px;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+font-weight: bold;
+}
+
+.cadastrar {
+background-color: rgb(35, 156, 104);
+color: black;
+font-weight: bold;
+}
+
+.limpar {
+background-color: rgb(190, 57, 57);
+color: black;
+font-weight: bold;
+}
+
+.loja {
+display: block;
+width: fit-content;
+margin: 15px auto 0 auto;
+padding: 10px 20px;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+text-decoration: none;
+text-align: center;
+font-family: inherit;
+background-color: #4a154b;
+color: white;
+}
+
+button:hover, .loja:hover {
+opacity: 0.9;
+}
+
+.fundo {
+position: fixed;
+top: 0;
+left: 0;
+width: 100vw;
+height: 100vh;
+object-fit: fill;
+object-position: center top;
+z-index: -1;
+}
+</style>
+</head>
+<body> 
+
+<img class="fundo" src="fundo3.jpeg" alt="Fundo">
+
+<!-- Cabeçalho unificado com o menu no topo -->
+<header>
+    <img class="logo" src="logo.jpeg" alt="Logo R&M Açaí">
+    <h1>R&M Açaí</h1>
+    
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="form.html">Cadastro</a>
+        <a href="pedido.html">Pedido</a>
+        <a href="fim.html">Confirmação</a>
+        <a href="contato&informacoes.html">História e Contato</a>
+    </nav>
+</header>
+
+<div class="container">
+    <p style="text-align: center; margin-top: 0;">Cadastre-se para receber promoções e cupons exclusivos!</p>
+
+    <form onsubmit="cadastro(event)">
+        <label for="nome">Nome Completo:</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" maxlength="100" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(00)00000-0000" required>
+
+        <label for="cep">CEP</label>
+        <input type="text" id="cep" name="cep" placeholder="00000-000" maxlength="9" required>
+
+        <label for="rua">Rua / Avenida</label>
+        <input type="text" id="rua" name="rua" placeholder="Ex: Rua das Flores" required>
+
+        <label for="bairro">Bairro</label>
+        <input type="text" id="bairro" name="bairro" placeholder="Ex: Centro" required>
+
+        <div class="botoes">
+            <button type="submit" class="cadastrar">Cadastrar</button>
+            <button type="reset" class="limpar">Limpar</button>
+        </div>
+
+        <a href="pedido.html" class="loja">Monte o seu açaí 🍨</a>
+    </form>
+
+    <script>
+        function cadastro(event) {
+            event.preventDefault();
+            alert("✨ Cadastro realizado com sucesso! 🎉");
+            document.querySelector("form").reset();
+        }
+    </script>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+body {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: sans-serif;
+color: #fff;
+text-align: center;
+}
+
+header {
+padding: 25px 20px;
+border-bottom: none; /* Remove a linha */
+}
+
+.logo {
+width: 100px;
+height: 90px;
+border-radius: 50%; /* Mantém o formato redondo se quiseres */
+object-fit: cover;
+margin-bottom: 10px;
+background-color: #47034b; /* Aplica exatamente a cor roxa de fundo da página */
+padding: 5px; /* (Opcional) Dá um pequeno respiro à volta da logo dentro do círculo */
+}
+
+header h1 {
+font-size: 22px;
+margin-bottom: 15px;
+color: black;
+}
+
+main {
+padding: 40px 20px;
+}
+
+main h2 {
+font-size: 30px;
+margin-bottom: 10px;
+color: black;
+}
+
+nav {
+display: flex;
+gap: 20px;
+align-items: center;
+justify-content: center;
+}
+
+nav a {
+color: #ffffff;
+text-decoration: none;
+font-weight: bold;
+font-family: sans-serif;
+
+background-color: #7b1385;
+padding: 8px 14px;
+border-radius: 50px;
+border: 2px solid black;
+} 
+
+main p, .destaques {
+color: black; /* Deixa o texto bem visível e branquinho */
+margin-bottom: 20px;
+}
+
+.foto-acai {
+max-width: 280px;
+width: 100%;
+border-radius: 12px;
+margin-bottom: 20px;
+}
+
+.botao, .botao-grande {
+background: #791273;
+color: #fff;
+text-decoration: none;
+font-weight: bold;
+border-radius: 20px;
+display: inline-block;
+}
+
+.botao {
+padding: 6px 18px;
+font-size: 14px;
+}
+
+.botao-grande {
+padding: 12px 24px;
+}
+
+footer {
+padding: 20px;
+color: black; /* Texto branco bem nítido */
+font-size: 13px;
+border-top: none;
+text-align: center;
+}
+
+.fundo {
+background-image: url('fundo3.jpeg');
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+width: 100%;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: space-between; /* Empurra o header para cima e o footer para o fundo */
+}

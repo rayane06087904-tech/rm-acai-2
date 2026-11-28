@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Monte seu Açaí</title>
+  <link rel="stylesheet" href="style_pedido.css">
+</head>
+<body>
+
+    <img class="fundo" src="fundo3.jpeg">
+
+<header>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="form.html">Cadastro</a>
+        <a href="pedido.html">Pedido</a>
+        <a href="fim.html">Confirmação</a>
+        <a href="contato&informacoes.html">História e Contato</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Monte seu Açaí 🍨</h2>
+
+<!-- 1. TAMANHO / MASSA -->
+<h3>1. Escolha o Tamanho/Massa:</h3>
+    <div class="opcao">
+      <label><input type="radio" name="tamanho" id="tam_trad300"> Tradicional (300ml)</label>
+      <strong><span class="preco">R$ 12,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="radio" name="tamanho" id="tam_trad500"> Tradicional (500ml)</label>
+       <strong><span class="preco">R$ 14,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="radio" name="tamanho" id="tam_trad700"> Tradicional (700ml)</label>
+      <strong><span class="preco">R$ 16,00</span></strong>
+    </div>
+
+    <div class="opcao">
+      <label><input type="radio" name="tamanho" id="tam_ninho300"> Açaí com Ninho (300ml)</label>
+      <strong><span class="preco">R$ 12,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="radio" name="tamanho" id="tam_ninho500"> Açaí com Ninho (500ml)</label>
+      <strong><span class="preco">R$ 14,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="radio" name="tamanho" id="tam_ninho700"> Açaí com Ninho (700ml)</label>
+      <strong><span class="preco">R$ 16,00</span></strong>
+    </div>
+
+    <div class="opcao">
+      <label><input type="radio" name="tamanho" id="tam_iog300"> Açaí com Iogurte (300ml)</label>
+      <strong><span class="preco">R$ 12,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="radio" name="tamanho" id="tam_iog500"> Açaí com Iogurte (500ml)</label>
+      <strong><span class="preco">R$ 14,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="radio" name="tamanho" id="tam_iog700"> Açaí com Iogurte (700ml)</label>
+      <strong><span class="preco">R$ 16,00</span></strong>
+    </div>
+
+    <!-- 2. CALDAS -->
+    <h3>2. Escolha a Calda:</h3>
+    <div class="opcao">
+      <label><input type="checkbox" id="calda_choc"> Chocolate</label>
+      <strong><span class="preco">R$ 1,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="calda_caram"> Caramelo</label>
+      <strong><span class="preco">R$ 1,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="calda_mor"> Morango</label>
+      <strong><span class="preco">R$ 1,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="calda_lim"> Limão</label>
+      <strong><span class="preco">R$ 1,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="calda_doce"> Doce de Leite</label>
+      <strong><span class="preco">R$ 1,00</span></strong>
+    </div>
+
+    <!-- 3. CREMES -->
+    <h3>3. Cremes:</h3>
+    <div class="opcao">
+      <label><input type="checkbox" id="creme_avela"> Creme de avelã</label>
+      <strong><span class="preco">R$ 3,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="creme_kitkat"> Creme de KitKat</label>
+      <strong><span class="preco">R$ 3,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="creme_ninho"> Creme de Ninho</label>
+      <strong><span class="preco">R$ 3,00</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="creme_leite"> Leite condensado</label>
+      <strong><span class="preco">R$ 3,00</span></strong>
+    </div>
+
+    <!-- 4. ADICIONAIS -->
+    <h3>4. Adicionais:</h3>
+    <div class="opcao">
+      <label><input type="checkbox" id="add_mm"> M&M</label>
+      <strong><span class="preco">R$ 2,50</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="add_pacoca"> Paçoca</label>
+      <strong><span class="preco">R$ 2,50</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="add_brownie"> Pedaços de Brownie</label>
+      <strong><span class="preco">R$ 2,50</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="add_leitepo"> Leite em pó</label>
+      <strong><span class="preco">R$ 2,50</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="add_granulado"> Granulado</label>
+      <strong><span class="preco">R$ 2,50</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="add_frutas"> Frutas (Banana, Morango, kiwi, uva)</label>
+      <strong><span class="preco">R$ 2,50</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="add_fini"> Fini</label>
+      <strong><span class="preco">R$ 2,50</span></strong>
+    </div>
+    <div class="opcao">
+      <label><input type="checkbox" id="add_bombom"> Bombom</label>
+      <strong><span class="preco">R$ 2,50</span></strong>
+    </div>
+
+    <!-- BOTÃO E RESULTADO -->
+    <button type="button" class="botao" onclick="calcularTotal()">Calcular</button>
+
+    <h3 id="resultado">Total do Pedido: R$ 0,00</h3>
+
+    <br>
+<a href="fim.html">
+  <button type="button" class="btn-finalizar">Confirmação</button>
+</a>
+  </div>
+
+  <script>
+    function calcularTotal() {
+      var total = 0;
+
+      // 1. TAMANHOS (300ml = 15 | 500ml = 20 | 700ml = 25)
+      if (document.getElementById('tam_trad300').checked || document.getElementById('tam_ninho300').checked || document.getElementById('tam_iog300').checked) {
+        total = total + 12;
+      }
+      if (document.getElementById('tam_trad500').checked || document.getElementById('tam_ninho500').checked || document.getElementById('tam_iog500').checked) {
+        total = total + 14;
+      }
+      if (document.getElementById('tam_trad700').checked || document.getElementById('tam_ninho700').checked || document.getElementById('tam_iog700').checked) {
+        total = total + 16;
+      }
+
+      // 2. CALDAS (Todas custam 2.00)
+      if (document.getElementById('calda_choc').checked) total = total + 1.00;
+      if (document.getElementById('calda_caram').checked) total = total + 1.00;
+      if (document.getElementById('calda_mor').checked) total = total + 1.00;
+      if (document.getElementById('calda_lim').checked) total = total + 1.00;
+      if (document.getElementById('calda_doce').checked) total = total + 1.00;
+
+      // 3. CREMES
+      if (document.getElementById('creme_avela').checked) total = total + 3.00;
+      if (document.getElementById('creme_kitkat').checked) total = total + 3.00;
+      if (document.getElementById('creme_ninho').checked) total = total + 3.00;
+      if (document.getElementById('creme_leite').checked) total = total + 3.00;
+
+      // 4. ADICIONAIS
+      if (document.getElementById('add_mm').checked) total = total + 2.50;
+      if (document.getElementById('add_pacoca').checked) total = total + 2.50;
+      if (document.getElementById('add_brownie').checked) total = total + 2.50;
+      if (document.getElementById('add_leitepo').checked) total = total + 2.50;
+      if (document.getElementById('add_granulado').checked) total = total + 2.50;
+      if (document.getElementById('add_frutas').checked) total = total + 2.50;
+      if (document.getElementById('add_fini').checked) total = total + 2.50;
+      if (document.getElementById('add_bombom').checked) total = total + 2.50;
+
+      // EXIBIR O TOTAL FORMATADO NA TELA
+      document.getElementById('resultado').innerText = 'Total do Pedido: R$ ' + total.toFixed(2).replace('.', ',');
+    }
+  </script>
+
+</body>
+</html>

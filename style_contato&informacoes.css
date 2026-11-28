@@ -1,0 +1,138 @@
+html, body {
+height: 100%;
+margin: 0;
+padding: 0;
+font-family: Arial, sans-serif;
+background-image: url('fundo3.jpeg');
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+}
+
+header {
+display: flex;
+flex-direction: column;
+align-items: center;    /* Centra tudo horizontalmente (logo, título e menu) */
+justify-content: center;
+padding: 25px 20px;
+text-align: center;
+}
+
+header h1 {
+margin: 10px 0;
+color: #47034b; /* Podes ajustar a cor do título se necessário para destacar */
+font-size: 24px;
+}
+
+nav {
+display: flex;
+gap: 12px;
+justify-content: center;
+align-items: center;
+margin-top: 15px;
+flex-wrap: wrap; /* Garante que os botões quebram linha em ecrãs menores se necessário */
+}
+
+main {
+padding: 40px 20px;
+}
+
+nav a {
+color: #ffffff;
+text-decoration: none;
+font-weight: bold;
+font-family: sans-serif;
+
+background-color: #7b1385;
+padding: 8px 14px;
+border-radius: 50px;
+border: 2px solid black;
+} 
+
+.logo {
+width: 100px;
+height: 90px;
+border-radius: 50%;
+object-fit: cover;
+margin-bottom: 5px;
+background-color: #47034b;
+padding: 4px;
+}
+
+header h1 {
+font-size: 22px;
+margin-bottom: 15px;
+color: black;
+align-items: center;
+}
+
+.botao-recomecar {
+display: inline-block;
+margin-top: 25px;
+padding: 12px 25px;
+background-color: #4A154B;
+color: white;
+text-decoration: none;
+border-radius: 8px;
+font-weight: bold;
+}
+
+body {
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+}
+
+main {
+flex: 1;
+max-width: 500px; /* Reduzido de 700px para 500px (ou o valor que preferires) */
+margin: 20px auto;
+padding: 0 20px;
+width: 90%;
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+main section {
+background-color: rgba(255, 255, 255, 0.95);
+padding: 20px;
+border-radius: 12px;
+text-align: center;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+border: 2px solid rgb(0, 0, 0);
+}
+
+/* Caixa principal que segura os 3 cartões */
+.info {
+display: flex;
+flex-wrap: wrap;       /* Deixa os cartões irem para a linha de baixo se faltar espaço */
+justify-content: center; /* Centra todos os cartões no ecrã */
+gap: 20px;             /* Espaço certinho entre eles */
+max-width: 1200px;
+margin: 20px auto;
+padding: 0 20px;
+}
+
+/* Cada cartão individual */
+.card {
+background-color: rgba(255, 255, 255, 0.95);
+padding: 20px;
+border-radius: 12px;
+text-align: center;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+border: 2px solid rgb(0, 0, 0);
+
+flex: 1;               /* Faz com que dividam o espaço de forma igual */
+min-width: 280px;      /* Largura mínima para o texto caber bem */
+max-width: 350px;      /* Impede que fiquem esticados demais */
+}
+
+footer {
+padding: 20px;
+color: black; /* Texto branco bem nítido */
+font-size: 13px;
+border-top: none;
+text-align: center;
+}
