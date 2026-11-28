@@ -8,6 +8,7 @@ background-size: cover;
 background-repeat: no-repeat;
 background-position: center;
 background-attachment: fixed;
+overflow-x: hidden;
 }
 
 header {
@@ -17,6 +18,12 @@ align-items: center;    /* Centra tudo horizontalmente (logo, título e menu) */
 justify-content: center;
 padding: 25px 20px;
 text-align: center;
+}
+
+/* Ajuste global para telemóveis */
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 header h1 {

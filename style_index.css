@@ -1,6 +1,7 @@
 body {
 margin: 0;
 padding: 0;
+overflow-x: hidden;
 box-sizing: border-box;
 font-family: sans-serif;
 color: #fff;
@@ -105,4 +106,10 @@ min-height: 100vh;
 display: flex;
 flex-direction: column;
 justify-content: space-between; /* Empurra o header para cima e o footer para o fundo */
+}
+
+/* Ajuste global para telemóveis */
+img {
+  max-width: 100%;
+  height: auto;
 }
