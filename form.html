@@ -24,6 +24,8 @@ body {
 img {
   max-width: 100%;
   height: auto;
+  height: 200;
+  object-fit: contain;
 }
 
 /* Cabeçalho unificado com o menu no topo */
@@ -54,10 +56,12 @@ header h1 {
 
 nav {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
   gap: 10px;
-  max-width: 400px; /* Reduzimos um pouco para forçar uma quebra limpa de 3 em 3 */
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap; /* Garante que os botões saltam para a linha seguinte de forma limpa se não couberem */
+  width: 100%;
+  max-width: 500px; /* Limita a largura do menu para os botões ficarem bem centrados */
   margin: 0 auto;
 }
 
@@ -71,10 +75,7 @@ nav a {
   border-radius: 50px;
   border: 2px solid black;
   font-size: 14px;
-  width: 45%; /* Cada botão ocupa quase metade, garantindo que ficam exatamente 2 por linha, ou podes ajustar para 30% se quiseres 3 por linha */
-  box-sizing: border-box;
-  text-align: center;
-}
+} 
 
 nav a:hover {
   opacity: 0.9;
