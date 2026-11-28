@@ -1,4 +1,4 @@
-body {
+html, body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
@@ -6,26 +6,44 @@ body {
   font-family: sans-serif;
   color: #fff;
   text-align: center;
+  width: 100%;
 }
 
 *, *::before, *::after {
   box-sizing: inherit;
 }
 
-header {
-  padding: 25px 20px;
-  border-bottom: none; /* Remove a linha */
+.fundo {
+  background-image: url('fundo3.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
   width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+header {
+  padding: 25px 15px;
+  border-bottom: none;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .logo {
   width: 100px;
   height: 90px;
-  border-radius: 50%; /* Mantém o formato redondo se quiseres */
+  border-radius: 50%;
   object-fit: cover;
   margin-bottom: 10px;
-  background-color: #47034b; /* Aplica exatamente a cor roxa de fundo da página */
-  padding: 5px; /* (Opcional) Dá um pequeno respiro à volta da logo dentro do círculo */
+  background-color: #47034b;
+  padding: 5px;
 }
 
 header h1 {
@@ -34,25 +52,15 @@ header h1 {
   color: black;
 }
 
-main {
-  padding: 40px 20px;
-  width: 100%;
-}
-
-main h2 {
-  font-size: 30px;
-  margin-bottom: 10px;
-  color: black;
-}
-
 nav {
   display: flex;
-  gap: 15px;
+  gap: 10px;
   align-items: center;
   justify-content: center;
-  flex-wrap: wrap; /* Essencial para quebrar linha no telemóvel sem estragar o layout */
+  flex-wrap: wrap; /* Garante que os botões saltam para a linha seguinte de forma limpa se não couberem */
   width: 100%;
-  padding: 0 10px;
+  max-width: 500px; /* Limita a largura do menu para os botões ficarem bem centrados */
+  margin: 0 auto;
 }
 
 nav a {
@@ -61,13 +69,28 @@ nav a {
   font-weight: bold;
   font-family: sans-serif;
   background-color: #7b1385;
-  padding: 8px 14px;
+  padding: 8px 12px;
   border-radius: 50px;
   border: 2px solid black;
+  font-size: 14px;
 } 
 
+main {
+  padding: 30px 15px;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+main h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: black;
+}
+
 main p, .destaques {
-  color: black; /* Deixa o texto bem visível */
+  color: black;
   margin-bottom: 20px;
 }
 
@@ -76,6 +99,8 @@ main p, .destaques {
   width: 100%;
   border-radius: 12px;
   margin-bottom: 20px;
+  border: 2px solid black;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
 
 .botao, .botao-grande {
@@ -85,6 +110,7 @@ main p, .destaques {
   font-weight: bold;
   border-radius: 20px;
   display: inline-block;
+  border: 2px solid black;
 }
 
 .botao {
@@ -98,26 +124,12 @@ main p, .destaques {
 
 footer {
   padding: 20px;
-  color: black; /* Texto bem nítido */
+  color: black;
   font-size: 13px;
-  border-top: none;
   text-align: center;
   width: 100%;
 }
 
-.fundo {
-  background-image: url('fundo3.jpeg');
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-  width: 100%;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between; /* Empurra o header para cima e o footer para o fundo */
-}
-
-/* Ajuste global para telemóveis */
 img {
   max-width: 100%;
   height: auto;
