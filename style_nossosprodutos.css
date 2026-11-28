@@ -1,0 +1,167 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  color: #fff;
+  text-align: center;
+  width: 100%;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+.fundo {
+  background-image: url('fundo3.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+header {
+  padding: 25px 15px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  width: 100px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+  background-color: #47034b;
+  padding: 5px;
+}
+
+header h1 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: black;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  background-color: #7b1385;
+  padding: 8px 12px;
+  border-radius: 50px;
+  border: 2px solid black;
+  font-size: 14px;
+} 
+
+main {
+  padding: 20px 15px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+main h2 {
+  font-size: 26px;
+  margin-bottom: 5px;
+  color: black;
+}
+
+.subtitulo {
+  color: black;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+/* Grelha flexível para os cartões alinhados */
+.produtos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+/* O Cartão (substitui os círculos por caixas arredondadas) */
+.card-produto {
+  background-color: #46063b;
+  border: 2px solid black;
+  border-radius: 16px;
+  width: 240px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.card-produto:hover {
+  transform: translateY(-3px);
+}
+
+/* Imagem dentro do cartão */
+.img-produto {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+}
+
+.loja {
+  display: block;
+  width: fit-content;
+  margin: 15px auto 0 auto;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  font-family: inherit;
+  background-color: #4a154b;
+  color: white;
+}
+
+
+/* Texto <p> em baixo da imagem */
+.titulo-card {
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0;
+  text-align: center;
+}
+
+footer {
+  padding: 20px;
+  color: black;
+  font-size: 13px;
+  text-align: center;
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
