@@ -6,12 +6,17 @@
 <title>Pedido Finalizado - R&M Açaí</title>
 <style>
 body {
-font-family: Arial, sans-serif;
-background-color: #f4f0f8;
-color: #333;
-margin: 0;
-padding: 0;
-overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  background-color: #f4f0f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
 }
 
 /* Ajuste global para telemóveis */
@@ -22,126 +27,129 @@ img {
 
 /* Cabeçalho unificado com o menu no topo */
 header {
-display: flex;
-flex-direction: column;
-align-items: center;
-text-align: center;
-padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  width: 100%;
 }
 
 .logo {
-width: 100px;
-height: 90px;
-border-radius: 50%;
-object-fit: cover;
-margin-bottom: 5px;
-background-color: #47034b;
-padding: 4px;
+  width: 100px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 5px;
+  background-color: #47034b;
+  padding: 4px;
 }
 
 header h1 {
-font-size: 22px;
-margin-bottom: 15px;
-color: black;
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: black;
 }
 
 nav {
-display: flex;
-justify-content: center;
-flex-wrap: wrap;
-gap: 15px;
-margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 10px;
+  width: 100%;
+  padding: 0 10px;
 }
 
 nav a {
-color: #ffffff;
-text-decoration: none;
-font-weight: bold;
-font-family: sans-serif;
-background-color: #7b1385;
-padding: 8px 14px;
-border-radius: 50px;
-border: 2px solid black;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: sans-serif;
+  background-color: #7b1385;
+  padding: 8px 14px;
+  border-radius: 50px;
+  border: 2px solid black;
 }
 
 nav a:hover {
-opacity: 0.9;
+  opacity: 0.9;
 }
 
 /* Contentor do cartão centralizado */
 main {
-display: flex;
-justify-content: center;
-align-items: center;
-padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  width: 100%;
 }
 
 .card {
-background-color: white;
-padding: 40px;
-border-radius: 15px;
-text-align: center;
-max-width: 450px;
-width: 100%;
-box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 450px;
+  width: 92%; /* Garante uma margem lateral segura no telemóvel */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
 
 h2 { 
-color: #4A154B; 
-margin-top: 0;
+  color: #4A154B; 
+  margin-top: 0;
 }
 
 p { 
-color: #333; 
-line-height: 1.5; 
+  color: #333; 
+  line-height: 1.5; 
 }
 
 .fundo {
-position: fixed;
-top: 0;
-left: 0;
-width: 100vw;
-height: 100vh;
-object-fit: fill;
-object-position: center top;
-z-index: -1;
-
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: fill;
+  object-position: center top;
+  z-index: -1;
 }
 
 .botao-recomecar {
-display: inline-block;
-margin-top: 25px;
-padding: 12px 25px;
-background-color: #4A154B;
-color: white;
-text-decoration: none;
-border-radius: 8px;
-font-weight: bold;
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background-color: #4A154B;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
 }
 
 .botao-recomecar:hover {
-background-color: #6a1b9a;
+  background-color: #6a1b9a;
 }
 
 a {
-text-decoration: none; /* Tira qualquer sublinhado dos links */
+  text-decoration: none; /* Tira qualquer sublinhado dos links */
 }
 
 .btn-finalizar {
-background-color: #4A154B;
-color: white;
-border: none;
-padding: 12px 20px;
-font-size: 16px;
-border-radius: 6px;
-cursor: pointer;
-margin-top: 15px;
-text-decoration: none;
-display: block;       /* Transforma o botão num bloco */
-margin-left: auto;    /* Centra automaticamente à esquerda */
-margin-right: auto;   /* Centra automaticamente à direita */
+  background-color: #4A154B;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+  text-decoration: none;
+  display: block;       /* Transforma o botão num bloco */
+  margin-left: auto;    /* Centra automaticamente à esquerda */
+  margin-right: auto;   /* Centra automaticamente à direita */
 }
-  </style>
+</style>
 </head>
 <body>
 
