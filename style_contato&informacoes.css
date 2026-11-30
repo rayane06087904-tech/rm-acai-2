@@ -92,7 +92,7 @@ main section {
 .info {
   display: flex;
   flex-wrap: wrap;  
-   justify-content: center;     
+  justify-content: center;     
   gap: 20px;             /* Espaço entre eles */
   max-width: 1000px;
   margin: 20px auto;
