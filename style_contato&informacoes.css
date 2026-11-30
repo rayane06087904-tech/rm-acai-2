@@ -91,16 +91,15 @@ main section {
 /* Caixa principal que segura os cartões */
 .info {
   display: flex;
-  flex-wrap: wrap;       /* Deixa os cartões irem para a linha de baixo se faltar espaço */
-  justify-content: center; /* Centra todos os cartões no ecrã */
-  gap: 20px;             /* Espaço certinho entre eles */
+  flex-wrap: wrap;       
+  gap: 20px;             /* Espaço entre eles */
   max-width: 1200px;
   margin: 20px auto;
   padding: 0 20px;
   width: 100%;
 }
 
-/* Cada cartão individual */
+/* Cada cartão */
 .card {
   background-color: rgba(255, 255, 255, 0.95);
   padding: 20px;

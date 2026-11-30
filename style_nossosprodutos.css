@@ -91,7 +91,6 @@ main h2 {
   font-size: 15px;
 }
 
-/* Grelha flexível para os cartões alinhados */
 .produtos {
   display: flex;
   flex-wrap: wrap;
@@ -121,10 +120,11 @@ main h2 {
   width: 100%;
   height: 220px; /* Aumentámos um pouco a altura para a imagem vertical caber melhor */
   object-fit: contain; /* Mostra a imagem inteira sem cortar nenhuma parte */
-  background-color: #47034b; /* O fundo à volta fica da mesma cor do cartão (roxo), disfarçando qualquer espaço vazio */
+  background-color: #47034b; 
   border-radius: 10px;
   margin-bottom: 10px;
 }
+
 .loja {
   display: block;
   width: fit-content;
