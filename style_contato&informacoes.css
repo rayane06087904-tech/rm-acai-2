@@ -22,7 +22,7 @@ html, body {
 header {
   display: flex;
   flex-direction: column;
-  align-items: center;    /* Centra tudo horizontalmente (logo, título e menu) */
+  align-items: center;    /* Centra tudo horizontalmente */
   justify-content: center;
   padding: 25px 20px;
   text-align: center;
