@@ -91,9 +91,10 @@ main section {
 /* Caixa principal que segura os cartões */
 .info {
   display: flex;
-  flex-wrap: wrap;       
+  flex-wrap: wrap;  
+   justify-content: center;     
   gap: 20px;             /* Espaço entre eles */
-  max-width: 1200px;
+  max-width: 1000px;
   margin: 20px auto;
   padding: 0 20px;
   width: 100%;
